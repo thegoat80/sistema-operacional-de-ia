@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Operacional de IA",
+  "description": "Sistema Operacional de Inteligência Artificial para Empresas. Centralize documentos, converse com IA nos seus dados, automatize tarefas e gerencie sua equipe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
